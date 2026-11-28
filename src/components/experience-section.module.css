@@ -1,5 +1,5 @@
 .experienceSection {
-  padding: 112px 0 120px;
+  padding: 88px 0 96px;
   background-color: var(--apple-bg-stone);
   position: relative;
 }
@@ -13,15 +13,15 @@
 .cardsStack {
   display: flex;
   flex-direction: column;
-  gap: 22px;
+  gap: 18px;
 }
 
 .experienceCard {
   position: relative;
   display: grid;
-  grid-template-columns: 280px minmax(0, 1fr);
-  gap: 44px;
-  padding: 40px 44px;
+  grid-template-columns: 250px minmax(0, 1fr);
+  gap: 36px;
+  padding: 30px 36px;
   background: var(--apple-bg-white);
   border-radius: var(--radius-bento);
   border: 1px solid var(--apple-border);
@@ -178,7 +178,98 @@
   transform: translateY(-1px);
 }
 
+.earlierBlock {
+  margin-top: 28px;
+}
+
+.earlierLabel {
+  font-size: 12.5px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--apple-text-tertiary);
+  margin: 0 0 14px 4px;
+}
+
+.earlierGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.compactCard {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 22px 24px;
+  background: var(--apple-bg-white);
+  border-radius: 20px;
+  border: 1px solid var(--apple-border);
+  box-shadow: var(--shadow-bento);
+  transition: transform var(--transition-fast), border-color var(--transition-fast);
+}
+
+.compactCard:hover {
+  transform: translateY(-2px);
+  border-color: var(--apple-border-strong);
+}
+
+.compactHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.compactCompany {
+  font-family: var(--font-family-display);
+  font-size: 17.5px;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  color: var(--apple-text-primary);
+  margin: 0 0 3px 0;
+}
+
+.compactRole {
+  font-size: 13.5px;
+  font-weight: 500;
+  color: var(--apple-text-secondary);
+  margin: 0;
+}
+
+.compactPeriod {
+  flex-shrink: 0;
+  padding: 4px 10px;
+  border-radius: var(--radius-pill);
+  background: var(--apple-bg-stone);
+  color: var(--apple-text-secondary);
+  font-size: 11.5px;
+  font-weight: 600;
+}
+
+.compactSummary {
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--apple-text-secondary);
+  margin: 0;
+}
+
+.compactTechBadge {
+  padding: 4px 10px;
+  border-radius: var(--radius-pill);
+  background: var(--apple-bg-stone);
+  color: var(--apple-text-primary);
+  font-size: 11.5px;
+  font-weight: 500;
+  border: 1px solid rgba(0, 0, 0, 0.04);
+}
+
 @media (max-width: 920px) {
+  .earlierGrid {
+    grid-template-columns: 1fr;
+  }
   .experienceSection {
     padding: 88px 0 96px;
   }

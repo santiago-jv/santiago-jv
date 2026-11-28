@@ -11,6 +11,9 @@ interface Props {
 
 const { locale } = Astro.props;
 const content = PORTFOLIO_CONTENT[locale];
+const primaryExperiences = content.experiences.slice(0, 2);
+const earlierExperiences = content.experiences.slice(2);
+const earlierLabel = locale === 'es' ? 'Experiencia previa' : 'Earlier Experience';
 ---
 
 <section id="experience" class={styles.experienceSection} data-cv-section>
@@ -18,13 +21,13 @@ const content = PORTFOLIO_CONTENT[locale];
     <SectionHeading content={content.experienceHeading} />
 
     <div class={styles.cardsStack}>
-      {content.experiences.map((item, index) => {
+      {primaryExperiences.map((item, index) => {
         const isCurrent = index === 0;
         return (
           <article
             class={styles.experienceCard}
             data-apple-reveal
-            style={`--reveal-delay: ${index * 90}ms;`}
+            style={`--reveal-delay: ${index * 80}ms;`}
           >
             <div class={styles.metaColumn}>
               <div class={styles.periodPill}>
@@ -61,5 +64,30 @@ const content = PORTFOLIO_CONTENT[locale];
         );
       })}
     </div>
+
+    {earlierExperiences.length > 0 && (
+      <div class={styles.earlierBlock} data-apple-reveal style="--reveal-delay: 160ms;">
+        <p class={styles.earlierLabel}>{earlierLabel}</p>
+        <div class={styles.earlierGrid}>
+          {earlierExperiences.map((item) => (
+            <article class={styles.compactCard}>
+              <div class={styles.compactHeader}>
+                <div>
+                  <h3 class={styles.compactCompany}>{item.company}</h3>
+                  <p class={styles.compactRole}>{item.role}</p>
+                </div>
+                <span class={styles.compactPeriod}>{item.period}</span>
+              </div>
+              <p class={styles.compactSummary}>{item.highlights[0]}</p>
+              <ul class={styles.techList} aria-label={`${item.company} technologies`}>
+                {item.tech.map((tech) => (
+                  <li class={styles.compactTechBadge}>{tech}</li>
+                ))}
+              </ul>
+            </article>
+          ))}
+        </div>
+      </div>
+    )}
   </div>
 </section>
