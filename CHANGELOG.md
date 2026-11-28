@@ -4,6 +4,11 @@ All notable changes to `santiago-jv` (`https://www.santiago-jv.tech`) are docume
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [4.6.0] - 2026-11-28
+
+### Features
+
+- feat(ui): compact experience section into 2 flagship cards + 2x2 earlier grid and tighten copy (`b68de32`)
 ## [4.5.4] - 2026-11-28
 
 ### Documentation & Maintenance
