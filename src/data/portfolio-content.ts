@@ -35,7 +35,8 @@ const FOOTER_SKILLS = [
   'NestJS',
   'Node.js',
   'TypeScript',
-  'Spring Boot',
+  'Java / Spring Boot',
+  'Python',
   'Kotlin / Ktor',
   'React / Angular',
   'AWS / GCP',
@@ -122,8 +123,8 @@ export const PORTFOLIO_CONTENT: Record<Locale, PortfolioLocaleContent> = {
         period: 'Jan 2025 – Present',
         location: 'Remote',
         highlights: [
-          'Migrated a legacy app and Firebase DB to normalized PostgreSQL + NestJS/TypeScript, accelerated with AI and Spec-Driven Development.',
-          'Ship end-to-end web, mobile, and cloud features (AWS, GCP, Cloudflare), real-time chat, AWS SQS/SNS, Redis/BullMQ, and Stripe payments.',
+          'Architected zero-downtime Firebase-to-PostgreSQL migration with live dual-database sync and backward compatibility across app versions.',
+          'Built event-driven flows with AWS SNS, SQS & Dead Letter Queues (DLQ), Redis locks/BullMQ, real-time chat, and Stripe across AWS, GCP & Cloudflare.',
           'Automated internal workflows with MCP, RAG, and AI skills/plugins; monitor SLAs in Datadog and iterate with CleverTap & Metabase.',
         ],
         tech: ['NestJS', 'TypeScript', 'React', 'PostgreSQL', 'Redis / BullMQ', 'AWS / GCP', 'MCP / RAG', 'Datadog'],
@@ -137,7 +138,7 @@ export const PORTFOLIO_CONTENT: Record<Locale, PortfolioLocaleContent> = {
           'Built high-volume merchant backend services in Node.js, TypeScript, LoopBack 4, Spring Boot (Java/Kotlin), and Ktor.',
           'Integrated Nequi QR, Transfiya, Refácil bill payments, and Tusdatos.co KYC so merchants could offer more payment methods and grow sales.',
         ],
-        tech: ['Node.js', 'LoopBack 4', 'Spring Boot', 'Kotlin / Ktor', 'PostgreSQL', 'MongoDB', 'Docker'],
+        tech: ['Node.js', 'LoopBack 4', 'Java / Spring Boot', 'Kotlin / Ktor', 'PostgreSQL', 'MongoDB', 'Docker'],
       },
       {
         role: 'Software Developer',
@@ -191,8 +192,8 @@ export const PORTFOLIO_CONTENT: Record<Locale, PortfolioLocaleContent> = {
       {
         title: 'Backend & Migrations',
         description:
-          'Scalable APIs in NestJS, Node.js, and Spring Boot with Redis locks/BullMQ and zero-downtime PostgreSQL & MongoDB migrations.',
-        tech: ['NestJS', 'Spring Boot', 'PostgreSQL', 'Redis'],
+          'Scalable APIs in NestJS, Node.js, Java (Spring Boot), and Python with Redis locks/BullMQ and zero-downtime PostgreSQL & MongoDB migrations.',
+        tech: ['NestJS', 'Java / Spring Boot', 'Python', 'PostgreSQL', 'Redis'],
         status: 'Core Focus',
         iconClassName: 'fa-solid fa-server',
       },
@@ -392,8 +393,8 @@ export const PORTFOLIO_CONTENT: Record<Locale, PortfolioLocaleContent> = {
         period: 'Ene 2025 – Actualidad',
         location: 'Remoto',
         highlights: [
-          'Migré una app legacy y Firebase a PostgreSQL normalizado + NestJS/TypeScript, acelerando entregas con IA y Spec-Driven Development.',
-          'Entrego features end-to-end (web, móvil, AWS, GCP, Cloudflare), chat en tiempo real, AWS SQS/SNS, Redis/BullMQ y pagos con Stripe.',
+          'Migración de Firebase a PostgreSQL con sincronización en vivo entre ambas bases de datos y retrocompatibilidad entre versiones de la app.',
+          'Arquitectura orientada a eventos con AWS SNS, SQS y Dead Letter Queues (DLQ), Redis/BullMQ, chat en tiempo real y Stripe sobre AWS, GCP y Cloudflare.',
           'Automaticé procesos internos con MCP, RAG y skills/plugins de IA; monitoreo SLAs en Datadog e itero con CleverTap y Metabase.',
         ],
         tech: ['NestJS', 'TypeScript', 'React', 'PostgreSQL', 'Redis / BullMQ', 'AWS / GCP', 'MCP / RAG', 'Datadog'],
@@ -407,7 +408,7 @@ export const PORTFOLIO_CONTENT: Record<Locale, PortfolioLocaleContent> = {
           'Construí servicios backend de alto tráfico con Node.js, TypeScript, LoopBack 4, Spring Boot (Java/Kotlin) y Ktor para comercios.',
           'Integré Nequi QR, Transfiya, pagos de facturas con Refácil y KYC con Tusdatos.co, ampliando métodos de pago y ventas.',
         ],
-        tech: ['Node.js', 'LoopBack 4', 'Spring Boot', 'Kotlin / Ktor', 'PostgreSQL', 'MongoDB', 'Docker'],
+        tech: ['Node.js', 'LoopBack 4', 'Java / Spring Boot', 'Kotlin / Ktor', 'PostgreSQL', 'MongoDB', 'Docker'],
       },
       {
         role: 'Software Developer',
@@ -461,8 +462,8 @@ export const PORTFOLIO_CONTENT: Record<Locale, PortfolioLocaleContent> = {
       {
         title: 'Backend y Migraciones',
         description:
-          'APIs escalables en NestJS, Node.js y Spring Boot con locks/BullMQ en Redis y migraciones seguras en PostgreSQL y MongoDB.',
-        tech: ['NestJS', 'Spring Boot', 'PostgreSQL', 'Redis'],
+          'APIs escalables en NestJS, Node.js, Java (Spring Boot) y Python con locks/BullMQ en Redis y migraciones seguras en PostgreSQL y MongoDB.',
+        tech: ['NestJS', 'Java / Spring Boot', 'Python', 'PostgreSQL', 'Redis'],
         status: 'Foco Principal',
         iconClassName: 'fa-solid fa-server',
       },

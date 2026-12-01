@@ -12,7 +12,7 @@
 - **Languages:** Spanish (Native), Technical English
 
 ## Core Technical Stack & Capabilities
-- **Backend & Languages:** Node.js, NestJS, TypeScript, Java, Spring Boot, Kotlin, Ktor, LoopBack 4, Express.js, JavaScript (ES6+), SQL, REST APIs, GraphQL; Frontend: React, Next.js, Angular, Astro, Redux
+- **Backend & Languages:** Node.js, NestJS, TypeScript, Java, Spring Boot, Python (FastAPI), Kotlin, Ktor, LoopBack 4, Express.js, JavaScript (ES6+), SQL, REST APIs, GraphQL; Frontend: React, Next.js, Angular, Astro, Redux
 - **Software Architecture & Distributed Systems:** Hexagonal Architecture (Ports & Adapters), Domain-Driven Design (DDD), Spec-Driven Development (SDD), Clean Architecture, Microservices, Real-Time Chat, Redis (Caching, Distributed Locks, Throttling & BullMQ Jobs), AWS SQS/SNS, Unit & AI-Powered E2E Testing
 - **AI Internal Tooling & Edge MCP:** Contributed to migrating manual team processes to AI-assisted workflows; improving and maintaining internal MCP (Model Context Protocol) tooling to connect services with preferred LLMs, evolving team-specific plugins and skills across internal work areas, prompting rules, and serverless edge MCP tooling on Cloudflare Workers
 - **Cloud, Serverless & DevOps:** AWS (Lambda, EC2, S3, RDS, SQS, CloudWatch), Google Cloud Functions, Cloudflare Workers, Docker, GitHub Actions, CI/CD pipelines
