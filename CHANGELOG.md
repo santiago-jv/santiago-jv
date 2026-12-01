@@ -4,6 +4,11 @@ All notable changes to `santiago-jv` (`https://www.santiago-jv.tech`) are docume
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [4.7.0] - 2026-12-01
+
+### Features
+
+- feat(profile): highlight Java, Spring Boot, and Python across portfolio, llms.txt, and CVs (`7ded9cd`)
 ## [4.6.0] - 2026-11-28
 
 ### Features
