@@ -4,6 +4,11 @@ All notable changes to `santiago-jv` (`https://www.santiago-jv.tech`) are docume
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [4.7.1] - 2026-12-16
+
+### Bug Fixes
+
+- fix(csp,config): allow Cloudflare Web Analytics in CSP and raise remote-config timeout to 3.5s (`722c3e5`)
 ## [4.7.0] - 2026-12-01
 
 ### Features
