@@ -1,0 +1,19 @@
+{
+  "context": {
+    "fileName": [
+      "GEMINI.md",
+      "AGENTS.md"
+    ],
+    "includeDirectories": [
+      ".agents/rules",
+      "docs"
+    ]
+  },
+  "fileFiltering": {
+    "respectGitIgnore": true,
+    "enableRecursiveFileSearch": true
+  },
+  "tools": {
+    "autoAccept": false
+  }
+}
